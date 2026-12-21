@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nicola Trozzi, PhD - Scientific Data, Bioimage & Editorial Consulting</title>
+  <meta name="description" content="Independent PhD consultant based in Switzerland offering publication-ready scientific figures, RNA-seq and proteomics analysis, 2D/3D bioimage workflows, scientific editing, and EN-IT technical translation.">
+  <style>
+    :root {
+      --bg: #f8f9fb;
+      --surface: #ffffff;
+      --ink: #111827;
+      --muted: #4b5563;
+      --accent: #0f4c5c;
+      --accent-dark: #0a3642;
+      --accent-soft: #e6f1f4;
+      --border: #e5e7eb;
+      --radius: 12px;
+      --maxw: 1020px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      gap: 16px;
+    }
+    .brand { font-weight: 700; font-size: 1.05rem; color: var(--ink); letter-spacing: -0.01em; }
+    .brand span { color: var(--accent); font-weight: 600; }
+    .nav-links { display: flex; gap: 20px; align-items: center; font-size: 0.94rem; }
+    .nav-links a { color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff !important;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-dark); text-decoration: none; }
+    .btn-outline {
+      display: inline-block;
+      border: 1.5px solid var(--accent);
+      color: var(--accent);
+      background: transparent;
+      padding: 9px 17px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+    .btn-outline:hover { background: var(--accent-soft); text-decoration: none; }
+    .hero {
+      padding: 56px 0 48px;
+      background: linear-gradient(180deg, #ffffff 0%, #f8f9fb 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 36px;
+      margin-bottom: 32px;
+    }
+    .hero-copy { flex: 1; min-width: 0; }
+    .hero-avatar {
+      width: 176px;
+      height: 176px;
+      border-radius: 18px;
+      object-fit: cover;
+      border: 3px solid #ffffff;
+      box-shadow: 0 10px 28px rgba(15, 76, 92, 0.14);
+      flex-shrink: 0;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin: 0 0 16px;
+      max-width: 780px;
+    }
+    .lead {
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 700px;
+      margin: 0 0 28px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px;
+    }
+    .metric {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .metric strong { display: block; font-size: 1.3rem; color: var(--ink); }
+    .metric span { font-size: 0.85rem; color: var(--muted); }
+    section { padding: 52px 0; }
+    h2 {
+      font-size: 1.65rem;
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+    }
+    .section-sub { color: var(--muted); margin: 0 0 28px; max-width: 680px; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-top { margin-bottom: 16px; }
+    .price-tag {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.15rem; }
+    .card p { margin: 0 0 12px; color: var(--muted); font-size: 0.95rem; }
+    .card ul { margin: 0; padding-left: 18px; color: var(--ink); font-size: 0.92rem; }
+    .card li { margin-bottom: 6px; }
+    .card-footer {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .proof-list { display: grid; gap: 12px; }
+    .proof-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .proof-item strong { display: block; font-size: 0.98rem; }
+    .proof-item span { font-size: 0.88rem; color: var(--muted); }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .step-num {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 6px;
+    }
+    .step h3 { margin: 0 0 6px; font-size: 1.03rem; }
+    .step p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .cta-box {
+      background: var(--accent);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 36px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .cta-box h2 { color: #ffffff; margin: 0 0 6px; }
+    .cta-box p { color: #dbeafe; margin: 0; max-width: 560px; }
+    .btn-white {
+      background: #ffffff;
+      color: var(--accent-dark) !important;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      display: inline-block;
+    }
+    .btn-white:hover { background: #f3f4f6; text-decoration: none; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
+    @media (max-width: 640px) {
+      .nav-links .hide-sm { display: none; }
+      .hero { padding: 40px 0 36px; }
+      .hero-grid { flex-direction: column-reverse; align-items: flex-start; gap: 20px; }
+      .hero-avatar { width: 112px; height: 112px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Nicola Trozzi, <span>PhD</span></div>
+      <nav class="nav-links">
+        <a href="#services" class="hide-sm">Services</a>
+        <a href="#track-record" class="hide-sm">Track Record</a>
+        <a href="#process" class="hide-sm">Process</a>
+        <a class="btn" href="mailto:nicola.trozzi@outlook.com?subject=Project%20Inquiry%20-%20Scientific%20Consulting">Request a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">Switzerland · Remote Global Consulting</div>
+            <h1>Publication-Grade Scientific Figures, Bioimage Pipelines &amp; Omics Analysis</h1>
+            <p class="lead">
+              Independent PhD biologist and quantitative scientist helping biotech teams, R&amp;D groups, and scientific publishers turn raw microscopy, RNA-seq, proteomics, and draft manuscripts into verified, submission-ready deliverables.
+            </p>
+            <div class="hero-actions" style="margin-bottom: 0;">
+              <a class="btn" href="mailto:nicola.trozzi@outlook.com?subject=Project%20Inquiry%20-%20Fixed%20Quote%20Request">Get a Fixed-Price Quote</a>
+              <a class="btn-outline" href="#services">View Packages &amp; Rates</a>
+            </div>
+          </div>
+          <img class="hero-avatar" src="avatar.jpg" alt="Nicola Trozzi, PhD">
+        </div>
+        <div class="metrics">
+          <div class="metric">
+            <strong>22 Publications</strong>
+            <span>13 first or co-first author</span>
+          </div>
+          <div class="metric">
+            <strong>72,026 Cells Curated</strong>
+            <span>327 species, EMBO Reports cover</span>
+          </div>
+          <div class="metric">
+            <strong>Python, R &amp; C++</strong>
+            <span>Omics, 3D imaging &amp; calibration</span>
+          </div>
+          <div class="metric">
+            <strong>English C2 / Native IT</strong>
+            <span>Editing, review &amp; EN-IT localization</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>Fixed-Scope Consulting Packages</h2>
+        <p class="section-sub">Transparent starting rates with clean documented deliverables. Custom retainers and daily consulting rates (CHF 750/day) are available for R&amp;D teams.</p>
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-top">
+              <div class="price-tag">From CHF 350 / USD 400</div>
+              <h3>Publication-Ready Scientific Figures</h3>
+              <p>Transform raw plots, microscopy panels, and rough sketches into cohesive vector figures built to journal or investor-deck specifications.</p>
+              <ul>
+                <li>Multi-panel alignment, crisp typography, colorblind-safe palettes</li>
+                <li>Exact journal column widths, verified scale bars, units, and legends</li>
+                <li>Vector SVG/PDF + 600 DPI TIFF exports plus plotting scripts</li>
+                <li>Optional graphical abstracts and journal cover concepts</li>
+              </ul>
+            </div>
+            <div class="card-footer">
+              <span>Typical turnaround: 2-5 days</span>
+              <a href="mailto:nicola.trozzi@outlook.com?subject=Quote%20Request%20-%20Scientific%20Figures">Inquire &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <div class="price-tag">From CHF 650 / USD 750</div>
+              <h3>RNA-seq, Proteomics &amp; Biostatistics</h3>
+              <p>End-to-end reproducible differential expression, quantitative proteomics, and statistical modelling in R and Python.</p>
+              <ul>
+                <li>DESeq2 RNA-seq and limma/proDA quantitative proteomics</li>
+                <li>Sample diagnostics (PCA, clustering, normalization) and GO enrichment</li>
+                <li>Publication-ready plots, clean CSV result tables, and Methods text</li>
+                <li>Fully documented reproducible R/Python notebook handover</li>
+              </ul>
+            </div>
+            <div class="card-footer">
+              <span>Typical turnaround: 3-7 days</span>
+              <a href="mailto:nicola.trozzi@outlook.com?subject=Quote%20Request%20-%20Omics%20and%20Statistics">Inquire &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <div class="price-tag">From CHF 750 / USD 900</div>
+              <h3>2D/3D Microscopy &amp; Bioimage Pipelines</h3>
+              <p>Automated image segmentation, cell tracking, and morphometrics workflows that replace slow manual tracing.</p>
+              <ul>
+                <li>Python (OpenCV, scikit-image, napari), Cellpose, PlantSeg, Fiji, MorphoGraphX</li>
+                <li>Batch processing scripts with calibrated physical unit extraction</li>
+                <li>Side-by-side visual overlay outputs for fast accuracy verification</li>
+                <li>Packaged Conda/uv environment and step-by-step usage guide</li>
+              </ul>
+            </div>
+            <div class="card-footer">
+              <span>Typical turnaround: 4-10 days</span>
+              <a href="mailto:nicola.trozzi@outlook.com?subject=Quote%20Request%20-%20Bioimage%20Pipeline">Inquire &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <div class="price-tag">From CHF 250 / USD 250</div>
+              <h3>Scientific Editing, Review &amp; EN-IT Translation</h3>
+              <p>PhD-level manuscript editing, pre-submission peer review, rebuttal polishing, and English-Italian technical translation.</p>
+              <ul>
+                <li>Language editing in Word Track Changes plus clean accepted copy</li>
+                <li>Internal consistency audit across text, tables, figures, and citations</li>
+                <li>Pre-submission scientific critique and target journal selection</li>
+                <li>Native Italian technical localization for biology, agritech, and lab tools</li>
+              </ul>
+            </div>
+            <div class="card-footer">
+              <span>Typical turnaround: 2-4 days</span>
+              <a href="mailto:nicola.trozzi@outlook.com?subject=Quote%20Request%20-%20Scientific%20Editing%20or%20Translation">Inquire &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="track-record" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container">
+        <h2>Selected Verified Track Record</h2>
+        <p class="section-sub">Peer-reviewed research, open-source datasets, hardware-software integration, and active editorial work.</p>
+        <div class="proof-list">
+          <div class="proof-item">
+            <div>
+              <strong>Growth history leaves a geometric trace in puzzle cells (EMBO Reports, 2026)</strong>
+              <span>First author &amp; cover artwork · Curated and validated 72,026 cell outlines across 327 plant species</span>
+            </div>
+            <a href="https://doi.org/10.1038/s44319-026-00755-y" target="_blank" rel="noopener">Read DOI &rarr;</a>
+          </div>
+          <div class="proof-item">
+            <div>
+              <strong>Epigenetic regulation of fruit shape determination by JAGGED (Nature Communications, 2026)</strong>
+              <span>Co-first author · Quantitative 3D imaging, RNA-seq, and developmental phenotyping</span>
+            </div>
+            <a href="https://doi.org/10.1038/s41467-026-73180-3" target="_blank" rel="noopener">Read DOI &rarr;</a>
+          </div>
+          <div class="proof-item">
+            <div>
+              <strong>Camelot: computer-automated micro-extensometer with optical tracking (BMC Biology, 2025)</strong>
+              <span>Co-first author · Developed open-source hardware, optical tracking, calibration, and MorphoRobotX control</span>
+            </div>
+            <a href="https://doi.org/10.1186/s12915-025-02216-9" target="_blank" rel="noopener">Read DOI &rarr;</a>
+          </div>
+          <div class="proof-item">
+            <div>
+              <strong>MorphoGraphX 2.0 (eLife, 2022) &amp; Open Data Repositories</strong>
+              <span>Contributing author (684 citations) · Open analysis datasets on Zenodo, Figshare, and GitHub</span>
+            </div>
+            <a href="https://doi.org/10.5281/zenodo.15184042" target="_blank" rel="noopener">Zenodo Data &rarr;</a>
+          </div>
+          <div class="proof-item">
+            <div>
+              <strong>Scientific Editorial &amp; Peer-Review Experience</strong>
+              <span>Active freelance scientific editor (A&amp;L, NAI, Wordvice, Enago) · Former Assistant Features Editor, Plant Physiology (10 articles)</span>
+            </div>
+            <a href="https://orcid.org/0000-0003-3951-6533" target="_blank" rel="noopener">ORCID &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="container">
+        <h2>Simple 3-Step Workflow</h2>
+        <p class="section-sub">Fast communication, zero ambiguity on scope, and clean deliverables you own completely.</p>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">Step 01</div>
+            <h3>Send Your Brief</h3>
+            <p>Email a short description of your dataset, draft figure, or manuscript plus your target deadline. NDA friendly.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">Step 02</div>
+            <h3>Fixed Quote &amp; Timeline</h3>
+            <p>Within 24 hours you receive a transparent fixed quote (CHF, EUR, or USD), exact deliverable list, and delivery date.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">Step 03</div>
+            <h3>Verified Handover</h3>
+            <p>Receive publication-ready outputs plus documented scripts or tracked-changes files, including one fast refinement round.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 12px;">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2>Need help on a deadline?</h2>
+            <p>Send your sample data, figure draft, or word count for a same-day fixed quote. Based in Vaud, Switzerland (CET/CEST), serving clients worldwide.</p>
+          </div>
+          <a class="btn-white" href="mailto:nicola.trozzi@outlook.com?subject=Quote%20Request%20-%20Nicola%20Trozzi%20Consulting">Email nicola.trozzi@outlook.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>Nicola Trozzi, PhD · Chavannes-près-Renens, Vaud, Switzerland</div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/nicola-trozzi-928632b3/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=TAY4SugAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://orcid.org/0000-0003-3951-6533" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://github.com/nicolatrozzi" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
