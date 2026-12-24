@@ -399,7 +399,7 @@
     .plate-btn:hover { border-color: rgba(17, 17, 19, 0.26); }
     .plate.plate-wide .plate-btn { aspect-ratio: 16 / 7.2; }
     .plate.plate-med .plate-btn { aspect-ratio: 16 / 9.5; }
-    .plate.plate-tall .plate-btn { aspect-ratio: 16 / 11.4; }
+    .plate.plate-tall .plate-btn { aspect-ratio: 16 / 13.2; }
     #gallery-grid.is-filtered .plate .plate-btn { aspect-ratio: 16 / 10.3; }
     .plate-btn img {
       width: 100%;
@@ -816,10 +816,10 @@
         <!-- Category Filters -->
         <div class="filter-bar">
           <div class="filter-tabs" role="tablist" aria-label="Filter portfolio plates">
-            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (8)</button>
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (10)</button>
             <button type="button" class="filter-btn" data-filter="illustration" role="tab" aria-selected="false">Illustration &amp; Editorial (3)</button>
-            <button type="button" class="filter-btn" data-filter="biomechanics" role="tab" aria-selected="false">Systems &amp; Biomechanics (3)</button>
-            <button type="button" class="filter-btn" data-filter="bioimaging" role="tab" aria-selected="false">3D Bioimaging &amp; AI (2)</button>
+            <button type="button" class="filter-btn" data-filter="bioimaging" role="tab" aria-selected="false">3D Bioimaging &amp; AI (3)</button>
+            <button type="button" class="filter-btn" data-filter="biomechanics" role="tab" aria-selected="false">Biomechanics &amp; FEM (4)</button>
           </div>
           <div class="filter-hint">Click any plate to inspect</div>
         </div>
@@ -904,28 +904,54 @@
           </figure>
 
           <figure class="plate plate-tall" data-cat="bioimaging">
-            <button type="button" class="plate-btn" data-lb-idx="7" aria-label="Inspect Cross-Kingdom Microscopy Plant Mouse and FE-SEM full size">
-              <img src="assets/portfolio/07_cross_kingdom_ai.jpg" alt="Cross-kingdom deep-learning microscopy across Arabidopsis, live mouse embryo light-sheet, fixed mouse 3D nuclei, and FE-SEM" decoding="async">
+            <button type="button" class="plate-btn" data-lb-idx="7" aria-label="Inspect 3D Live-Cell Fruit Morphogenesis from Nature Communications 2026 full size">
+              <img src="assets/portfolio/07_natcomm_capsella_3d.jpg" alt="3D live-cell MorphoGraphX heatmaps of Capsella rubella WT and Crjag fruits showing cell size, growth, proliferation, and anisotropy from Nature Communications 2026" decoding="async">
+            </button>
+            <figcaption>
+              <div>
+                <strong>3D Live-Cell Fruit Morphogenesis (Capsella rubella)</strong>
+                <span><em>Nature Communications</em> (2026) &middot; Co-first author, 3D live-cell imaging analysis</span>
+              </div>
+              <div class="plate-idx">07</div>
+            </figcaption>
+          </figure>
+
+          <figure class="plate plate-tall" data-cat="bioimaging">
+            <button type="button" class="plate-btn" data-lb-idx="8" aria-label="Inspect Cross-Kingdom Microscopy Plant Mouse and FE-SEM full size">
+              <img src="assets/portfolio/08_cross_kingdom_ai.jpg" alt="Cross-kingdom deep-learning microscopy across Arabidopsis, live mouse embryo light-sheet, fixed mouse 3D nuclei, and FE-SEM" decoding="async">
             </button>
             <figcaption>
               <div>
                 <strong>Cross-Kingdom Microscopy: Plant, Mouse &amp; FE-SEM</strong>
                 <span><em>bioRxiv</em> (2026) &middot; First author, MX-CNN plant, mouse &amp; FE-SEM benchmarks</span>
               </div>
-              <div class="plate-idx">07</div>
+              <div class="plate-idx">08</div>
             </figcaption>
           </figure>
 
-          <figure class="plate plate-tall" data-cat="biomechanics">
-            <button type="button" class="plate-btn" data-lb-idx="8" aria-label="Inspect Live Confocal Microscopy and Tensile Strain Mapping full size">
-              <img src="assets/portfolio/08_bmc_confocal_strain.jpg" alt="Live confocal microscopy and tensile strain mapping using Camelot from BMC Biology 2025" decoding="async">
+          <figure class="plate" data-cat="biomechanics">
+            <button type="button" class="plate-btn" data-lb-idx="9" aria-label="Inspect Live Confocal Microscopy and Tensile Strain Mapping full size">
+              <img src="assets/portfolio/09_bmc_confocal_strain.jpg" alt="Live confocal microscopy and tensile strain mapping using Camelot from BMC Biology 2025" decoding="async">
             </button>
             <figcaption>
               <div>
                 <strong>Live Confocal Microscopy &amp; Tensile Strain Mapping</strong>
                 <span><em>BMC Biology</em> (2025) &middot; Co-first author, Camelot extensometer &amp; strain maps</span>
               </div>
-              <div class="plate-idx">08</div>
+              <div class="plate-idx">09</div>
+            </figcaption>
+          </figure>
+
+          <figure class="plate" data-cat="biomechanics">
+            <button type="button" class="plate-btn" data-lb-idx="10" aria-label="Inspect 3D Finite Element Biomechanics Simulation full size">
+              <img src="assets/portfolio/10_ijms_3d_fem.jpg" alt="3D finite element tissue biomechanics simulation and stress fields from IJMS 2022" decoding="async">
+            </button>
+            <figcaption>
+              <div>
+                <strong>3D Finite Element Biomechanics &amp; Stress Fields</strong>
+                <span><em>IJMS</em> (2022) &middot; Co-first author, 3D cellular patterning &amp; stress models</span>
+              </div>
+              <div class="plate-idx">10</div>
             </figcaption>
           </figure>
         </div>
@@ -1111,7 +1137,7 @@
   <!-- Opaque Museum Lightbox -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Portfolio plate inspection">
     <div class="lb-top">
-      <div class="mono" id="lb-counter">01 / 09</div>
+      <div class="mono" id="lb-counter">01 / 11</div>
       <div class="lb-controls">
         <button type="button" class="lb-btn" id="lb-prev" aria-label="Previous plate">&larr; Prev</button>
         <button type="button" class="lb-btn" id="lb-next" aria-label="Next plate">Next &rarr;</button>
@@ -1175,16 +1201,28 @@
         doi: 'https://doi.org/10.1007/s12551-026-01475-2'
       },
       {
-        src: 'assets/portfolio/07_cross_kingdom_ai.jpg',
+        src: 'assets/portfolio/07_natcomm_capsella_3d.jpg',
+        title: '3D Live-Cell Fruit Morphogenesis (Capsella rubella)',
+        sub: 'Lü, Chen, Trozzi et al., Nature Communications 17:7666 (2026) · Co-first author (live-cell imaging analysis), Fig. 1',
+        doi: 'https://doi.org/10.1038/s41467-026-73180-3'
+      },
+      {
+        src: 'assets/portfolio/08_cross_kingdom_ai.jpg',
         title: 'Cross-Kingdom Microscopy: Plant, Mouse & FE-SEM Benchmarks',
         sub: 'Trozzi et al., bioRxiv (Dec 2026) · First author, MX-CNN deep-learning inference (Fig. 2A-L)',
         doi: 'https://doi.org/10.64898/2026.12.18.775307'
       },
       {
-        src: 'assets/portfolio/08_bmc_confocal_strain.jpg',
+        src: 'assets/portfolio/09_bmc_confocal_strain.jpg',
         title: 'Live Confocal Microscopy & Tensile Strain Mapping (Camelot)',
         sub: 'Trozzi, Wodniok, Kelly-Bellow et al., BMC Biology 23:112 (2025) · Co-first author, Fig. 5',
         doi: 'https://doi.org/10.1186/s12915-025-02216-9'
+      },
+      {
+        src: 'assets/portfolio/10_ijms_3d_fem.jpg',
+        title: '3D Finite Element Tissue Biomechanics & Stress Fields',
+        sub: 'Majda, Trozzi, Mosca & Smith, IJMS 23(10):5651 (2022) · Co-first author, Fig. 5',
+        doi: 'https://doi.org/10.3390/ijms23105651'
       }
     ];
 
