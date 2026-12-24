@@ -708,6 +708,18 @@
       .brand span, .hide-xs { display: none; }
       .nav-cta { padding: 8px 12px; font-size: 0.74rem; }
     }
+
+    @media print {
+      @page { margin: 14mm; }
+      body { background: #ffffff; color: #000000; }
+      header, .filter-bar, .hero-actions, .featured-actions, .contact-actions, .lightbox { display: none !important; }
+      .container { max-width: 100%; padding: 0; }
+      .hero { padding: 0 0 18px; }
+      section { padding: 24px 0; break-inside: avoid-page; }
+      figure.plate, .featured-spread, .practice-row, .pub-row { break-inside: avoid; }
+      .plate-btn { border: 1px solid #d0d0d0; padding: 6px; }
+      a[href^="http"]::after { content: ""; }
+    }
   </style>
 </head>
 <body>
@@ -790,7 +802,7 @@
             <div class="featured-kicker">Featured Cover &middot; EMBO Reports Vol. 27, Issue 10</div>
             <h3>Growth dynamics shape puzzle cell geometry</h3>
             <p class="featured-desc">
-              Original concept illustration and print cover artwork for our first-author study in <em>EMBO Reports</em> (May 2026), synthesising cellular growth anisotropy across 72,026 standardised cell outlines from 327 species.
+              Cover artwork selected for our first-author study in <em>EMBO Reports</em> (May 2026), synthesising cellular growth anisotropy across 72,026 standardised cell outlines from 327 species.
             </p>
             <p class="featured-meta">First Author &amp; Cover Artist &middot; EMBO Reports 27, 2559-2580 (2026)</p>
             <div class="featured-actions">
@@ -871,7 +883,7 @@
             <figcaption>
               <div>
                 <strong>Cross-Kingdom Microscopy: Plant, Mouse &amp; FE-SEM</strong>
-                <span><em>bioRxiv</em> (2026) &middot; Confocal, live mouse light-sheet 3D &amp; nuclei CNNs</span>
+                <span><em>bioRxiv</em> (2026) &middot; MX-CNN deep-learning inference across plant, mouse &amp; FE-SEM benchmarks</span>
               </div>
               <div class="plate-idx">05</div>
             </figcaption>
@@ -929,7 +941,9 @@
           <div class="aside-meta">
             Direct PhD execution<br>
             Fixed quotes or day-rate consulting<br>
-            NDA friendly &middot; 24h response (CET)
+            Invoicing in CHF, EUR, or USD<br>
+            EN (C2), IT (native), FR &middot; NDA friendly<br>
+            24h response (Lausanne, CET)
           </div>
         </aside>
 
@@ -1016,7 +1030,7 @@
               <div class="pub-year">2026</div>
               <div>
                 <strong>Epigenetic regulation of fruit shape determination by the JAGGED gene in Capsella rubella</strong>
-                <span><em>Nature Communications</em> 17, 7666 &middot; Co-first author &middot; 3D morphometrics, chromatin &amp; RNA-seq</span>
+                <span><em>Nature Communications</em> 17, 7666 &middot; Co-first author &middot; 3D morphometrics, chromatin &amp; RNA&#8209;seq</span>
               </div>
               <a class="pub-link" href="https://doi.org/10.1038/s41467-026-73180-3" target="_blank" rel="noopener">DOI &nearr;</a>
             </div>
@@ -1043,7 +1057,7 @@
               <div class="pub-year">2025</div>
               <div>
                 <strong>Camelot: a computer-automated micro-extensometer with low-cost optical tracking</strong>
-                <span><em>BMC Biology</em> 23, 112 &middot; Co-first author &middot; Open-source hardware, optical tracking &amp; MorphoRobotX</span>
+                <span><em>BMC Biology</em> 23, 112 &middot; Co-first author &middot; Open-source extensometer &amp; MorphoRobotX control</span>
               </div>
               <a class="pub-link" href="https://doi.org/10.1186/s12915-025-02216-9" target="_blank" rel="noopener">DOI &nearr;</a>
             </div>
@@ -1149,8 +1163,8 @@
       },
       {
         src: 'assets/portfolio/05_cross_kingdom_ai.jpg',
-        title: 'Cross-Kingdom Microscopy: Plant, Live Mouse Embryo, 3D Nuclei & FE-SEM',
-        sub: 'Trozzi et al., bioRxiv (Dec 2026) · First author, Fig. 2A-L',
+        title: 'Cross-Kingdom Microscopy: Plant, Mouse & FE-SEM Benchmarks',
+        sub: 'Trozzi et al., bioRxiv (Dec 2026) · First author, MX-CNN deep-learning inference (Fig. 2A-L)',
         doi: 'https://doi.org/10.64898/2026.12.18.775307'
       },
       {
@@ -1242,7 +1256,17 @@
     document.getElementById('lb-prev').addEventListener('click', e => { e.stopPropagation(); showPlate(currentIdx - 1); });
     document.getElementById('lb-next').addEventListener('click', e => { e.stopPropagation(); showPlate(currentIdx + 1); });
     document.getElementById('lb-close').addEventListener('click', closeLb);
-    document.getElementById('lb-stage').addEventListener('click', e => { if (e.target.id === 'lb-stage') closeLb(); });
+    lb.addEventListener('click', e => {
+      if (e.target === lb || e.target.id === 'lb-stage') closeLb();
+    });
+    let touchStartX = null;
+    lb.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', e => {
+      if (touchStartX === null) return;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      touchStartX = null;
+      if (Math.abs(dx) > 45) showPlate(currentIdx + (dx < 0 ? 1 : -1));
+    }, { passive: true });
     document.addEventListener('keydown', e => {
       if (!lb.classList.contains('open')) return;
       if (e.key === 'Escape') closeLb();
