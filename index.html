@@ -397,7 +397,8 @@
       transition: border-color 0.2s ease;
     }
     .plate-btn:hover { border-color: rgba(17, 17, 19, 0.26); }
-    .plate.plate-wide .plate-btn { aspect-ratio: 16 / 8.3; }
+    .plate.plate-wide .plate-btn { aspect-ratio: 16 / 7.2; }
+    .plate.plate-med .plate-btn { aspect-ratio: 16 / 9.5; }
     .plate.plate-tall .plate-btn { aspect-ratio: 16 / 11.4; }
     #gallery-grid.is-filtered .plate .plate-btn { aspect-ratio: 16 / 10.3; }
     .plate-btn img {
@@ -816,113 +817,113 @@
         <div class="filter-bar">
           <div class="filter-tabs" role="tablist" aria-label="Filter portfolio plates">
             <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (8)</button>
-            <button type="button" class="filter-btn" data-filter="illustration" role="tab" aria-selected="false">Illustration &amp; Schematics (3)</button>
-            <button type="button" class="filter-btn" data-filter="bioimaging" role="tab" aria-selected="false">Bioimaging &amp; AI (3)</button>
-            <button type="button" class="filter-btn" data-filter="biomechanics" role="tab" aria-selected="false">Biomechanics &amp; FEM (2)</button>
+            <button type="button" class="filter-btn" data-filter="illustration" role="tab" aria-selected="false">Illustration &amp; Editorial (3)</button>
+            <button type="button" class="filter-btn" data-filter="biomechanics" role="tab" aria-selected="false">Systems &amp; Biomechanics (3)</button>
+            <button type="button" class="filter-btn" data-filter="bioimaging" role="tab" aria-selected="false">3D Bioimaging &amp; AI (2)</button>
           </div>
           <div class="filter-hint">Click any plate to inspect</div>
         </div>
 
         <div class="gallery-grid" id="gallery-grid">
           <figure class="plate" data-cat="illustration">
-            <button type="button" class="plate-btn" data-lb-idx="1" aria-label="Inspect Multi-Scale Biological Illustration full size">
-              <img src="assets/portfolio/01_bamboo_illustration.jpg" alt="Multi-scale biological illustration of Moso bamboo biomechanics from Plant Physiology 2025" decoding="async">
+            <button type="button" class="plate-btn" data-lb-idx="1" aria-label="Inspect Cell Biology and Membrane Trafficking Illustration full size">
+              <img src="assets/portfolio/01_p4b_cell_biology.jpg" alt="Custom vector cell biology illustration of cellulose synthase trafficking and cortical microtubules from Plant Physiology 2024" decoding="async">
             </button>
             <figcaption>
               <div>
-                <strong>Multi-Scale Biological Illustration (Moso Bamboo)</strong>
-                <span><em>Plant Physiology</em> (2025) &middot; Sole-author conceptual illustration</span>
+                <strong>Cell Biology &amp; Membrane Trafficking Illustration</strong>
+                <span><em>Plant Physiology</em> (2024) &middot; Sole author, custom vector cell-wall diagram</span>
               </div>
               <div class="plate-idx">01</div>
             </figcaption>
           </figure>
 
-          <figure class="plate" data-cat="bioimaging">
-            <button type="button" class="plate-btn" data-lb-idx="2" aria-label="Inspect Deep-Learning 3D Bioimage Segmentation Pipeline full size">
-              <img src="assets/portfolio/04_mxcnn_pipeline.jpg" alt="Deep-learning 3D bioimage segmentation pipeline MX-CNN from bioRxiv 2026" decoding="async">
+          <figure class="plate" data-cat="illustration">
+            <button type="button" class="plate-btn" data-lb-idx="2" aria-label="Inspect Multi-Scale Botanical and Biomechanical Illustration full size">
+              <img src="assets/portfolio/02_bamboo_biomechanics.jpg" alt="Multi-scale botanical and biomechanical illustration of Moso bamboo with SEM vascular bundle inset from Plant Physiology 2025" decoding="async">
             </button>
             <figcaption>
               <div>
-                <strong>Deep-Learning 3D Bioimage Segmentation (MX-CNN)</strong>
-                <span><em>bioRxiv</em> (2026) &middot; First author, PyTorch/ONNX models in MorphoGraphX</span>
+                <strong>Multi-Scale Botanical &amp; Biomechanical Illustration</strong>
+                <span><em>Plant Physiology</em> (2025) &middot; Sole author, Moso bamboo anatomy &amp; SEM inset</span>
               </div>
               <div class="plate-idx">02</div>
             </figcaption>
           </figure>
 
-          <figure class="plate plate-wide" data-cat="illustration">
-            <button type="button" class="plate-btn" data-lb-idx="3" aria-label="Inspect Scientific Workflow Infographic full size">
-              <img src="assets/portfolio/02_biophys_workflow.jpg" alt="Scientific workflow and systems infographic from Biophysical Reviews 2026" decoding="async">
+          <figure class="plate plate-med" data-cat="illustration">
+            <button type="button" class="plate-btn" data-lb-idx="3" aria-label="Inspect EMBO Reports Editorial Synopsis and Graphical Abstract full size">
+              <img src="assets/portfolio/03_embo_editorial_diptych.jpg" alt="EMBO Reports 2026 botanical synopsis artwork paired with vector graphical abstract of puzzle-cell growth history" decoding="async">
             </button>
             <figcaption>
               <div>
-                <strong>Scientific Workflow &amp; Systems Infographic</strong>
-                <span><em>Biophysical Reviews</em> (2026) &middot; First author, Fig. 6 graphical abstract</span>
+                <strong>Editorial Synopsis Artwork &amp; Graphical Abstract</strong>
+                <span><em>EMBO Reports</em> (2026) &middot; First author, botanical mosaic &amp; vector synopsis</span>
               </div>
               <div class="plate-idx">03</div>
             </figcaption>
           </figure>
 
-          <figure class="plate plate-wide" data-cat="illustration">
-            <button type="button" class="plate-btn" data-lb-idx="4" aria-label="Inspect Vector Scientific Schematics full size">
-              <img src="assets/portfolio/03_biophys_schematics.jpg" alt="Vector scientific schematics of experimental mechanobiology methods from Biophysical Reviews 2026" decoding="async">
+          <figure class="plate plate-med" data-cat="bioimaging">
+            <button type="button" class="plate-btn" data-lb-idx="4" aria-label="Inspect 3D Organ Morphometrics and Cell-Fate Patterning full size">
+              <img src="assets/portfolio/06_qpb_morphometrics_fate.jpg" alt="3D organ morphometrics, null-model spatial statistics, and cell-fate schematic from Quantitative Plant Biology 2026" decoding="async">
             </button>
             <figcaption>
               <div>
-                <strong>Vector Scientific Schematics (Mechanobiology Toolbox)</strong>
-                <span><em>Biophysical Reviews</em> (2026) &middot; First author, Fig. 1a-h vector diagrams</span>
+                <strong>3D Organ Morphometrics &amp; Cell-Fate Patterning</strong>
+                <span><em>Quantitative Plant Biology</em> (2026) &middot; First author, 3D maps &amp; fate schematic</span>
               </div>
               <div class="plate-idx">04</div>
             </figcaption>
           </figure>
 
-          <figure class="plate plate-tall" data-cat="bioimaging">
-            <button type="button" class="plate-btn" data-lb-idx="5" aria-label="Inspect Cross-Kingdom Microscopy Plant Mouse and FE-SEM full size">
-              <img src="assets/portfolio/05_cross_kingdom_ai.jpg" alt="Cross-kingdom deep-learning microscopy across Arabidopsis, live mouse embryo light-sheet, fixed mouse 3D nuclei, and FE-SEM" decoding="async">
+          <figure class="plate plate-wide" data-cat="biomechanics">
+            <button type="button" class="plate-btn" data-lb-idx="5" aria-label="Inspect Systems Biology and Experimental Workflow Infographic full size">
+              <img src="assets/portfolio/04_biophys_workflow.jpg" alt="Systems biology and experimental workflow infographic from microextensometry to FEM prediction in Biophysical Reviews 2026" decoding="async">
             </button>
             <figcaption>
               <div>
-                <strong>Cross-Kingdom Microscopy: Plant, Mouse &amp; FE-SEM</strong>
-                <span><em>bioRxiv</em> (2026) &middot; MX-CNN deep-learning inference across plant, mouse &amp; FE-SEM benchmarks</span>
+                <strong>Systems Biology &amp; Experimental Workflow Infographic</strong>
+                <span><em>Biophysical Reviews</em> (2026) &middot; First author, Fig. 6 extensometry-to-FEM pipeline</span>
               </div>
               <div class="plate-idx">05</div>
             </figcaption>
           </figure>
 
-          <figure class="plate plate-tall" data-cat="bioimaging">
-            <button type="button" class="plate-btn" data-lb-idx="6" aria-label="Inspect 3D Whole-Leaf Time-Lapse Morphometrics full size">
-              <img src="assets/portfolio/06_embo_wholeleaf_3d.jpg" alt="3D whole-leaf time-lapse morphometrics comparing Col-0 and jaw-D from EMBO Reports 2026" decoding="async">
+          <figure class="plate plate-wide" data-cat="biomechanics">
+            <button type="button" class="plate-btn" data-lb-idx="6" aria-label="Inspect Histology Mechanics and Conceptual Synthesis full size">
+              <img src="assets/portfolio/05_biophys_histology_mechanics.jpg" alt="Conceptual biophysics figure pairing custom icons, stained epidermal histology, and anisotropic stress-strain curves from Biophysical Reviews 2026" decoding="async">
             </button>
             <figcaption>
               <div>
-                <strong>3D Whole-Leaf Time-Lapse Growth Morphometrics</strong>
-                <span><em>EMBO Reports</em> (2026) &middot; First author, Fig. 4A-D surface heatmaps</span>
+                <strong>Histology, Mechanics &amp; Conceptual Synthesis</strong>
+                <span><em>Biophysical Reviews</em> (2026) &middot; First author, Fig. 5 icons, histology &amp; curves</span>
               </div>
               <div class="plate-idx">06</div>
             </figcaption>
           </figure>
 
-          <figure class="plate" data-cat="biomechanics">
-            <button type="button" class="plate-btn" data-lb-idx="7" aria-label="Inspect Live Confocal Microscopy and Tensile Strain Mapping full size">
-              <img src="assets/portfolio/07_bmc_confocal_strain.jpg" alt="Live confocal microscopy and tensile strain mapping using Camelot from BMC Biology 2025" decoding="async">
+          <figure class="plate plate-tall" data-cat="bioimaging">
+            <button type="button" class="plate-btn" data-lb-idx="7" aria-label="Inspect Cross-Kingdom Microscopy Plant Mouse and FE-SEM full size">
+              <img src="assets/portfolio/07_cross_kingdom_ai.jpg" alt="Cross-kingdom deep-learning microscopy across Arabidopsis, live mouse embryo light-sheet, fixed mouse 3D nuclei, and FE-SEM" decoding="async">
             </button>
             <figcaption>
               <div>
-                <strong>Live Confocal Microscopy &amp; Tensile Strain Mapping</strong>
-                <span><em>BMC Biology</em> (2025) &middot; Co-first author, Camelot extensometer &amp; strain</span>
+                <strong>Cross-Kingdom Microscopy: Plant, Mouse &amp; FE-SEM</strong>
+                <span><em>bioRxiv</em> (2026) &middot; First author, MX-CNN plant, mouse &amp; FE-SEM benchmarks</span>
               </div>
               <div class="plate-idx">07</div>
             </figcaption>
           </figure>
 
-          <figure class="plate" data-cat="biomechanics">
-            <button type="button" class="plate-btn" data-lb-idx="8" aria-label="Inspect 3D Finite Element Biomechanics Simulation full size">
-              <img src="assets/portfolio/08_ijms_3d_fem.jpg" alt="3D finite element tissue biomechanics simulation and stress fields from IJMS 2022" decoding="async">
+          <figure class="plate plate-tall" data-cat="biomechanics">
+            <button type="button" class="plate-btn" data-lb-idx="8" aria-label="Inspect Live Confocal Microscopy and Tensile Strain Mapping full size">
+              <img src="assets/portfolio/08_bmc_confocal_strain.jpg" alt="Live confocal microscopy and tensile strain mapping using Camelot from BMC Biology 2025" decoding="async">
             </button>
             <figcaption>
               <div>
-                <strong>3D Finite Element Biomechanics &amp; Stress Fields</strong>
-                <span><em>IJMS</em> (2022) &middot; Co-first author, 3D cellular patterning &amp; stress models</span>
+                <strong>Live Confocal Microscopy &amp; Tensile Strain Mapping</strong>
+                <span><em>BMC Biology</em> (2025) &middot; Co-first author, Camelot extensometer &amp; strain maps</span>
               </div>
               <div class="plate-idx">08</div>
             </figcaption>
@@ -1138,52 +1139,52 @@
         doi: 'https://doi.org/10.1038/s44319-026-00755-y'
       },
       {
-        src: 'assets/portfolio/01_bamboo_illustration.jpg',
-        title: 'Multi-Scale Biological Illustration (Moso Bamboo Biomechanics)',
-        sub: 'Trozzi, Plant Physiology 199:kiaf452 (2025) · Sole author News & Views',
+        src: 'assets/portfolio/01_p4b_cell_biology.jpg',
+        title: 'Cell Biology & Membrane Trafficking Illustration (P4B)',
+        sub: 'Trozzi, Plant Physiology 196(1):12-13 (2024) · Sole author, custom vector diagram',
+        doi: 'https://doi.org/10.1093/plphys/kiae305'
+      },
+      {
+        src: 'assets/portfolio/02_bamboo_biomechanics.jpg',
+        title: 'Multi-Scale Botanical & Biomechanical Illustration (Moso Bamboo)',
+        sub: 'Trozzi, Plant Physiology 199(2):kiaf452 (2025) · Sole author, macro-to-ultrastructure anatomy',
         doi: 'https://doi.org/10.1093/plphys/kiaf452'
       },
       {
-        src: 'assets/portfolio/04_mxcnn_pipeline.jpg',
-        title: 'Deep-Learning 3D Bioimage Segmentation Pipeline (MX-CNN)',
-        sub: 'Trozzi et al., bioRxiv (Dec 2026) · First author, Fig. 1A-C',
-        doi: 'https://doi.org/10.64898/2026.12.18.775307'
+        src: 'assets/portfolio/03_embo_editorial_diptych.jpg',
+        title: 'Editorial Synopsis Artwork & Graphical Abstract (Puzzle Cells)',
+        sub: 'Trozzi et al., EMBO Reports 27(10):2559-2580 (2026) · First author, botanical synopsis & vector graphic',
+        doi: 'https://doi.org/10.1038/s44319-026-00755-y'
       },
       {
-        src: 'assets/portfolio/02_biophys_workflow.jpg',
-        title: 'Scientific Workflow & Systems Infographic (Microextensometry to FEM)',
-        sub: 'Trozzi & Majda, Biophysical Reviews (2026) · First author, Fig. 6',
+        src: 'assets/portfolio/06_qpb_morphometrics_fate.jpg',
+        title: '3D Organ Morphometrics & Cell-Fate Patterning',
+        sub: 'Trozzi & Majda, Quantitative Plant Biology 7 (2026) · First author, Fig. 1A-C',
+        doi: 'https://doi.org/10.1017/qpb.2026.10043'
+      },
+      {
+        src: 'assets/portfolio/04_biophys_workflow.jpg',
+        title: 'Systems Biology & Experimental Workflow Infographic',
+        sub: 'Trozzi & Majda, Biophysical Reviews (2026) · First author, Fig. 6 integrated extensometry-to-FEM pipeline',
         doi: 'https://doi.org/10.1007/s12551-026-01475-2'
       },
       {
-        src: 'assets/portfolio/03_biophys_schematics.jpg',
-        title: 'Vector Scientific Schematics (Plant Mechanobiology Toolbox)',
-        sub: 'Trozzi & Majda, Biophysical Reviews (2026) · First author, Fig. 1a-h',
+        src: 'assets/portfolio/05_biophys_histology_mechanics.jpg',
+        title: 'Histology, Mechanics & Conceptual Synthesis',
+        sub: 'Trozzi & Majda, Biophysical Reviews (2026) · First author, Fig. 5 tissue stiffness icons & histology',
         doi: 'https://doi.org/10.1007/s12551-026-01475-2'
       },
       {
-        src: 'assets/portfolio/05_cross_kingdom_ai.jpg',
+        src: 'assets/portfolio/07_cross_kingdom_ai.jpg',
         title: 'Cross-Kingdom Microscopy: Plant, Mouse & FE-SEM Benchmarks',
         sub: 'Trozzi et al., bioRxiv (Dec 2026) · First author, MX-CNN deep-learning inference (Fig. 2A-L)',
         doi: 'https://doi.org/10.64898/2026.12.18.775307'
       },
       {
-        src: 'assets/portfolio/06_embo_wholeleaf_3d.jpg',
-        title: '3D Whole-Leaf Time-Lapse Growth & Area Morphometrics',
-        sub: 'Trozzi et al., EMBO Reports 27(10):2559-2580 (2026) · First author, Fig. 4A-D',
-        doi: 'https://doi.org/10.1038/s44319-026-00755-y'
-      },
-      {
-        src: 'assets/portfolio/07_bmc_confocal_strain.jpg',
+        src: 'assets/portfolio/08_bmc_confocal_strain.jpg',
         title: 'Live Confocal Microscopy & Tensile Strain Mapping (Camelot)',
         sub: 'Trozzi, Wodniok, Kelly-Bellow et al., BMC Biology 23:112 (2025) · Co-first author, Fig. 5',
         doi: 'https://doi.org/10.1186/s12915-025-02216-9'
-      },
-      {
-        src: 'assets/portfolio/08_ijms_3d_fem.jpg',
-        title: '3D Finite Element Tissue Biomechanics & Stress Fields',
-        sub: 'Majda, Trozzi, Mosca & Smith, IJMS 23(10):5651 (2022) · Co-first author, Fig. 5',
-        doi: 'https://doi.org/10.3390/ijms23105651'
       }
     ];
 
