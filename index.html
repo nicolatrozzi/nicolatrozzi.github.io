@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nicolatrozzi.github.io/">
   <meta property="og:title" content="Nicola Trozzi, PhD · Scientific Illustration, 3D Bioimaging &amp; Editorial Consulting">
-  <meta property="og:description" content="EMBO Reports cover artist and computational biologist (22 peer-reviewed papers). Scientific illustration, MorphoGraphX/Python 3D bioimaging, omics, and PhD editorial consulting.">
+  <meta property="og:description" content="EMBO Reports cover artist and computational biologist (22 published scientific articles). Scientific illustration, MorphoGraphX and Python 3D bioimaging, omics, and PhD editorial consulting.">
   <meta property="og:image" content="https://nicolatrozzi.github.io/assets/og-preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -436,6 +436,169 @@
       white-space: nowrap;
     }
 
+    /* Interactive Deliverable Dossier (Swiss Editorial Monograph - zero SaaS boxes) */
+    .dossier-panel { display: none; padding-top: 8px; }
+    .dossier-panel.active { display: block; }
+    .dossier-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 44px;
+      align-items: start;
+    }
+    .dossier-stage {
+      background: var(--plate-bg);
+      border: 1px solid var(--rule);
+      padding: 28px 32px;
+    }
+    .dossier-stage.stage-flush { padding: 16px; }
+    .edit-mode-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .edit-modes { display: flex; gap: 20px; flex-wrap: wrap; }
+    .mode-btn {
+      background: none;
+      border: none;
+      padding: 2px 0 6px;
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      border-bottom: 1.5px solid transparent;
+      cursor: pointer;
+    }
+    .mode-btn:hover { color: var(--ink); }
+    .mode-btn.active { color: var(--ink); border-bottom-color: var(--ink); font-weight: 500; }
+    .edit-prose {
+      font-family: var(--serif);
+      font-size: 1.07rem;
+      line-height: 1.78;
+      color: var(--ink);
+      margin: 0 0 18px;
+    }
+    .edit-prose del {
+      color: #a12020;
+      text-decoration: line-through;
+      text-decoration-thickness: 1.3px;
+      background: rgba(161, 32, 32, 0.06);
+      padding: 0 2px;
+    }
+    .edit-prose ins {
+      color: #164e3a;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1.3px;
+      background: rgba(22, 78, 58, 0.07);
+      padding: 0 2px;
+    }
+    .edit-prose[data-view="original"] ins { display: none; }
+    .edit-prose[data-view="original"] del {
+      color: inherit;
+      text-decoration: none;
+      background: none;
+      padding: 0;
+    }
+    .edit-prose[data-view="clean"] del { display: none; }
+    .edit-prose[data-view="clean"] ins {
+      color: inherit;
+      text-decoration: none;
+      background: none;
+      padding: 0;
+    }
+    .edit-caption {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      border-top: 1px solid var(--rule);
+      padding-top: 12px;
+      margin: 0;
+    }
+    .dossier-notes h3 {
+      font-family: var(--serif);
+      font-size: 1.38rem;
+      font-weight: 400;
+      margin: 0 0 12px;
+      line-height: 1.24;
+    }
+    .dossier-notes p {
+      font-size: 0.91rem;
+      color: var(--ink-secondary);
+      margin: 0 0 18px;
+      line-height: 1.64;
+    }
+    .query-list {
+      border-top: 1px solid var(--rule-strong);
+      margin: 0 0 22px;
+      padding: 0;
+      list-style: none;
+    }
+    .query-list li {
+      padding: 13px 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+      line-height: 1.56;
+    }
+    .query-list strong {
+      display: block;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .sample-img-btn {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: none;
+      background: #ffffff;
+      cursor: zoom-in;
+    }
+    .sample-img-btn img { display: block; width: 100%; height: auto; }
+    .turntable-wrap {
+      position: relative;
+      user-select: none;
+      cursor: grab;
+      background: #ffffff;
+      touch-action: pan-y;
+    }
+    .turntable-wrap:active { cursor: grabbing; }
+    .turntable-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+      pointer-events: none;
+    }
+    .turntable-bar {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 4px 2px;
+      border-top: 1px solid var(--rule);
+      margin-top: 10px;
+    }
+    .turntable-range {
+      flex: 1;
+      accent-color: var(--ink);
+      cursor: pointer;
+    }
+    .tt-angle {
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      min-width: 42px;
+      text-align: right;
+    }
+
     /* Asymmetric Editorial Split (Practice & Publications - ZERO 2x2 template boxes!) */
     .editorial-split {
       display: grid;
@@ -699,6 +862,8 @@
       .featured-spread { grid-template-columns: 1fr; gap: 24px; padding: 26px 0 32px; }
       .featured-cover-btn { max-width: 280px; }
       .gallery-grid { grid-template-columns: 1fr; gap: 32px; }
+      .dossier-grid { grid-template-columns: 1fr; gap: 26px; }
+      .dossier-stage { padding: 20px; }
       .editorial-split { grid-template-columns: 1fr; gap: 28px; }
       .practice-row { grid-template-columns: 1fr; gap: 6px; padding: 22px 0; }
       .pub-row { grid-template-columns: 1fr; gap: 4px; }
@@ -729,6 +894,7 @@
       <a class="brand" href="#">Nicola Trozzi <span>PhD</span></a>
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#work">Work</a>
+        <a href="#samples" class="hide-xs">Samples</a>
         <a href="#practice" class="hide-xs">Practice</a>
         <a href="#publications" class="hide-sm">Publications</a>
         <a href="assets/Nicola_Trozzi_Visual_Portfolio.pdf" target="_blank" rel="noopener" class="hide-sm">Portfolio PDF</a>
@@ -960,6 +1126,116 @@
       </div>
     </section>
 
+    <section id="samples">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Interactive Deliverable Dossier</h2>
+          <p class="sec-note">Inspect representative editing markup, omics figure precision, and interactive 3D bioimaging geometry.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Deliverable sample tabs">
+            <button type="button" class="filter-btn active" data-dossier="editing" role="tab" aria-selected="true">01 &middot; Scientific Editing</button>
+            <button type="button" class="filter-btn" data-dossier="omics" role="tab" aria-selected="false">02 &middot; Omics &amp; Data Figures</button>
+            <button type="button" class="filter-btn" data-dossier="turntable" role="tab" aria-selected="false">03 &middot; 3D Bioimaging Turntable</button>
+          </div>
+          <div class="filter-hint">Interactive client preview</div>
+        </div>
+
+        <!-- Panel 01: Live Scientific Editing Markup -->
+        <div class="dossier-panel active" id="dossier-editing">
+          <div class="dossier-grid">
+            <div class="dossier-stage">
+              <div class="edit-mode-bar">
+                <div class="edit-modes" role="tablist" aria-label="Editing markup view">
+                  <button type="button" class="mode-btn" data-edit-view="original">Original Draft</button>
+                  <button type="button" class="mode-btn active" data-edit-view="tracked">Tracked Markup</button>
+                  <button type="button" class="mode-btn" data-edit-view="clean">Clean Final</button>
+                </div>
+                <span class="filter-hint">Word Track Changes style</span>
+              </div>
+              <p class="edit-prose" id="edit-prose" data-view="tracked">
+                <del>In order to investigate the mechanical properties of the epidermal tissue layer, we performed</del><ins>To quantify epidermal wall stiffness, we conducted</ins> uniaxial micro-extensometry on <del>isolated wild-type and mutant samples</del><ins>excised hypocotyl segments from wild-type and mutant seedlings</ins> (<ins><em>n</em> = 12 biological replicates per genotype; </ins>Fig. 2A). <del>The results showed that there was a significant reduction in stiffness</del><ins>Wall stiffness decreased by 34%</ins> in the mutant compared with <del>control</del><ins>wild-type controls</ins> (<em>P</em> = 0.002<ins>, two-sided Mann-Whitney <em>U</em> test</ins>), <del>which strongly suggests that</del><ins>indicating that</ins> pectin de-methylesterification <del>plays an important role in</del><ins>modulates</ins> load-bearing anisotropy during rapid elongation.
+              </p>
+              <p class="edit-caption">Representative life-science manuscript excerpt &middot; Demonstrating active voice, statistical completeness, and zero loss of technical precision.</p>
+            </div>
+            <div class="dossier-notes">
+              <h3>Substantive PhD copyediting with actionable author queries</h3>
+              <p>Every manuscript, Horizon Europe proposal, or technical application note is delivered with full Microsoft Word Track Changes, a clean publication-ready copy, and targeted scientific margin queries that catch peer-review vulnerabilities before submission.</p>
+              <ul class="query-list">
+                <li>
+                  <strong>Query 01 &middot; Statistical Test &amp; Sample Size</strong>
+                  Specified biological replicate count (<em>n</em> = 12) and exact non-parametric test alongside the <em>P</em> value to match <em>Nature</em> and <em>EMBO</em> reporting checklists.
+                </li>
+                <li>
+                  <strong>Query 02 &middot; Precision &amp; Conciseness</strong>
+                  Replaced vague hedging ("significant reduction", "plays an important role") with quantitative magnitude (34%) and direct mechanistic verbs, cutting word count by 22%.
+                </li>
+              </ul>
+              <a class="link-action" href="mailto:nicola.trozzi@outlook.com?subject=Scientific%20Editing%20or%20Review%20Inquiry">Request an editing quote &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 02: Multi-Panel Omics & Data Figures -->
+        <div class="dossier-panel" id="dossier-omics">
+          <div class="dossier-grid">
+            <div class="dossier-stage stage-flush">
+              <button type="button" class="sample-img-btn" id="omics-zoom-btn" aria-label="Inspect multi-panel RNA-seq and pathway figure full size">
+                <img src="assets/samples/rnaseq_multipanel_sample.jpg" alt="Publication-grade four-panel RNA-seq and proteomics figure showing differential expression volcano plot, clustered Z-score heatmap, PCA with ellipses, and GO/GSEA pathway enrichment" loading="lazy">
+              </button>
+            </div>
+            <div class="dossier-notes">
+              <h3>Reproducible R &amp; Python figures built to journal specifications</h3>
+              <p>From raw count matrices or proteomics tables to aligned, colourblind-safe multi-panel figures ready for <em>Nature</em>, <em>Cell</em>, <em>Science</em>, or investor decks. Every plot ships with clean vector SVG/PDF masters and commented scripts.</p>
+              <ul class="query-list">
+                <li>
+                  <strong>Pipelines &amp; Statistics</strong>
+                  Differential expression (DESeq2), quantitative proteomics (limma, proDA), PCA quality control, hierarchical clustering, and GO/GSEA pathway enrichment.
+                </li>
+                <li>
+                  <strong>Press-Ready Typography &amp; Layout</strong>
+                  Consistent font hierarchy, exact column widths, explicit <em>n</em> and FDR thresholds, and Okabe-Ito or Viridis palettes tested for greyscale legibility.
+                </li>
+              </ul>
+              <a class="link-action" href="mailto:nicola.trozzi@outlook.com?subject=Omics%20Analysis%20or%20Data%20Figures%20Inquiry">Request a data figure quote &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 03: Interactive 3D Bioimaging Turntable -->
+        <div class="dossier-panel" id="dossier-turntable">
+          <div class="dossier-grid">
+            <div class="dossier-stage stage-flush">
+              <div class="turntable-wrap" id="tt-stage" aria-label="Interactive 360 degree 3D cellular tissue viewer">
+                <img id="tt-img" src="assets/turntable/cell_00.jpg" alt="3D segmented epidermal puzzle-cell monolayer colored by cellular growth anisotropy rendered in Blender Cycles" draggable="false">
+              </div>
+              <div class="turntable-bar">
+                <button type="button" class="mode-btn active" id="tt-play">Auto-orbit</button>
+                <input type="range" class="turntable-range" id="tt-range" min="0" max="23" value="0" aria-label="Rotate 3D biological specimen">
+                <span class="tt-angle" id="tt-angle">0&deg;</span>
+              </div>
+            </div>
+            <div class="dossier-notes">
+              <h3>Drag to inspect 3D cellular morphogenesis &amp; Blender shading</h3>
+              <p>Built directly from quantitative microscopy geometry or custom CAD meshes, rendered in physically based Blender Cycles for journal covers, mechanism-of-action animations, web 360 viewers (.glb), and grant visuals.</p>
+              <ul class="query-list">
+                <li>
+                  <strong>Data-Driven Biological Fidelity</strong>
+                  Direct import of 3D confocal meshes (MorphoGraphX, Fiji, Python), spatial heatmaps, and custom optical/mechanical instrumentation models.
+                </li>
+                <li>
+                  <strong>Multi-Channel Deliverables</strong>
+                  4K transparent PNGs, press-ready 600 DPI CMYK covers, web-ready .glb files, and locked Blender studio rigs for reusable catalog or figure updates.
+                </li>
+              </ul>
+              <a class="link-action" href="mailto:nicola.trozzi@outlook.com?subject=3D%20Scientific%20Illustration%20or%20Cover%20Inquiry">Request a 3D visual quote &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="practice">
       <div class="container editorial-split">
         <aside class="split-aside">
@@ -1026,7 +1302,7 @@
         <aside class="split-aside">
           <h2>Publications &amp; Background</h2>
           <p>
-            22 peer-reviewed journal articles (13 first or co-first author) and 2 preprints spanning developmental biology, bioimage analysis, tissue biomechanics, and multi-omics.
+            22 published scientific articles (13 first or co-first author) and 2 preprints spanning developmental biology, bioimage analysis, tissue biomechanics, and multi-omics.
           </p>
 
           <div class="aside-block">
@@ -1226,8 +1502,114 @@
         title: '3D Finite Element Tissue Biomechanics & Stress Fields',
         sub: 'Majda, Trozzi, Mosca & Smith, IJMS 23(10):5651 (2022) · Co-first author, Fig. 5',
         doi: 'https://doi.org/10.3390/ijms23105651'
+      },
+      {
+        src: 'assets/samples/rnaseq_multipanel_sample.jpg',
+        title: 'Multi-Panel RNA-seq, Clustering, PCA & Pathway Enrichment Showcase',
+        sub: 'Reproducible R/Python publication figure suite (DESeq2, limma, Okabe-Ito & Viridis palettes)',
+        doi: 'https://nicolatrozzi.github.io/assets/Nicola_Trozzi_Capabilities_and_Rates.pdf'
       }
     ];
+
+    // Interactive Deliverable Dossier Tabs
+    const ttPreloaded = [];
+    let ttFramesLoaded = false;
+    function preloadTurntable() {
+      if (ttFramesLoaded) return;
+      ttFramesLoaded = true;
+      for (let i = 0; i < 24; i++) {
+        const im = new Image();
+        im.src = 'assets/turntable/cell_' + String(i).padStart(2, '0') + '.jpg';
+        ttPreloaded.push(im);
+      }
+    }
+
+    document.querySelectorAll('[data-dossier]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.dossier;
+        document.querySelectorAll('[data-dossier]').forEach(b => {
+          const act = b === btn;
+          b.classList.toggle('active', act);
+          b.setAttribute('aria-selected', act ? 'true' : 'false');
+        });
+        document.querySelectorAll('.dossier-panel').forEach(p => {
+          p.classList.toggle('active', p.id === 'dossier-' + id);
+        });
+        if (id === 'turntable') {
+          preloadTurntable();
+          startTurntable();
+        } else {
+          stopTurntable();
+        }
+      });
+    });
+
+    // Editing Before/Tracked/Clean Switcher
+    const editProse = document.getElementById('edit-prose');
+    document.querySelectorAll('[data-edit-view]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        editProse.dataset.view = btn.dataset.editView;
+        document.querySelectorAll('[data-edit-view]').forEach(b => b.classList.toggle('active', b === btn));
+      });
+    });
+
+    // Omics Sample Lightbox Trigger
+    const omicsBtn = document.getElementById('omics-zoom-btn');
+    if (omicsBtn) omicsBtn.addEventListener('click', () => showPlate(11));
+
+    // Interactive 360 Turntable Drag + Auto-Orbit
+    const ttImg = document.getElementById('tt-img');
+    const ttRange = document.getElementById('tt-range');
+    const ttAngle = document.getElementById('tt-angle');
+    const ttPlay = document.getElementById('tt-play');
+    const ttStage = document.getElementById('tt-stage');
+    let ttIdx = 0;
+    let ttTimer = null;
+    let ttDragging = false;
+    let ttDragStartX = 0;
+    let ttDragStartIdx = 0;
+
+    function setTurntableFrame(idx) {
+      ttIdx = ((idx % 24) + 24) % 24;
+      ttImg.src = 'assets/turntable/cell_' + String(ttIdx).padStart(2, '0') + '.jpg';
+      ttRange.value = ttIdx;
+      ttAngle.textContent = (ttIdx * 15) + '\u00b0';
+    }
+    function startTurntable() {
+      if (ttTimer) return;
+      ttPlay.classList.add('active');
+      ttPlay.textContent = 'Pause orbit';
+      ttTimer = setInterval(() => setTurntableFrame(ttIdx + 1), 140);
+    }
+    function stopTurntable() {
+      if (ttTimer) { clearInterval(ttTimer); ttTimer = null; }
+      ttPlay.classList.remove('active');
+      ttPlay.textContent = 'Auto-orbit';
+    }
+    ttPlay.addEventListener('click', () => {
+      preloadTurntable();
+      if (ttTimer) stopTurntable(); else startTurntable();
+    });
+    ttRange.addEventListener('input', () => {
+      preloadTurntable();
+      stopTurntable();
+      setTurntableFrame(Number(ttRange.value));
+    });
+    ttStage.addEventListener('pointerdown', e => {
+      preloadTurntable();
+      stopTurntable();
+      ttDragging = true;
+      ttDragStartX = e.clientX;
+      ttDragStartIdx = ttIdx;
+      ttStage.setPointerCapture(e.pointerId);
+    });
+    ttStage.addEventListener('pointermove', e => {
+      if (!ttDragging) return;
+      const step = Math.round((e.clientX - ttDragStartX) / 14);
+      setTurntableFrame(ttDragStartIdx + step);
+    });
+    ttStage.addEventListener('pointerup', () => { ttDragging = false; });
+    ttStage.addEventListener('pointercancel', () => { ttDragging = false; });
 
     // Category Filtering
     const galleryGrid = document.getElementById('gallery-grid');
