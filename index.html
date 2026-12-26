@@ -263,7 +263,8 @@
     }
 
     /* Sections */
-    section { padding: 72px 0; border-bottom: 1px solid var(--rule); }
+    section { padding: 72px 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 84px; }
+    #contact { scroll-margin-top: 84px; }
     .sec-head {
       display: flex;
       justify-content: space-between;
@@ -1182,7 +1183,7 @@
           <div class="dossier-grid">
             <div class="dossier-stage stage-flush">
               <button type="button" class="sample-img-btn" id="omics-zoom-btn" aria-label="Inspect multi-panel RNA-seq and pathway figure full size">
-                <img src="assets/samples/rnaseq_multipanel_sample.jpg" alt="Publication-grade four-panel RNA-seq and proteomics figure showing differential expression volcano plot, clustered Z-score heatmap, PCA with ellipses, and GO/GSEA pathway enrichment" loading="lazy">
+                <img src="assets/samples/rnaseq_multipanel_sample.jpg" alt="Publication-grade four-panel RNA-seq and proteomics figure showing differential expression volcano plot, clustered Z-score heatmap, PCA with ellipses, and GO/GSEA pathway enrichment" decoding="async">
               </button>
             </div>
             <div class="dossier-notes">
@@ -1611,13 +1612,13 @@
     ttStage.addEventListener('pointerup', () => { ttDragging = false; });
     ttStage.addEventListener('pointercancel', () => { ttDragging = false; });
 
-    // Category Filtering
+    // Category Filtering (scoped strictly to #work [data-filter] buttons)
     const galleryGrid = document.getElementById('gallery-grid');
-    document.querySelectorAll('.filter-btn').forEach(btn => {
+    document.querySelectorAll('#work .filter-btn[data-filter]').forEach(btn => {
       btn.addEventListener('click', () => {
         const cat = btn.dataset.filter;
         galleryGrid.classList.toggle('is-filtered', cat !== 'all');
-        document.querySelectorAll('.filter-btn').forEach(b => {
+        document.querySelectorAll('#work .filter-btn[data-filter]').forEach(b => {
           const active = b === btn;
           b.classList.toggle('active', active);
           b.setAttribute('aria-selected', active ? 'true' : 'false');
