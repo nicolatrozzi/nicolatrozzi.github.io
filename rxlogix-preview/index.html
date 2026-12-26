@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RxLogix · Unified Pharmacovigilance &amp; Drug Safety Platform</title>
+  <meta name="description" content="You discover medicines. We power drug safety. One unified cloud platform connecting 3 core products, 14 modules, 8 domains, and PVOne.AI.">
+  <link rel="canonical" href="https://www.rxlogix.com/">
+  <link rel="alternate" hreflang="en" href="https://www.rxlogix.com/">
+  <link rel="alternate" hreflang="ja" href="https://www.rxlogix.com/ja/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23F6F3EC'/%3E%3Crect x='2' y='2' width='60' height='60' rx='8' fill='none' stroke='%23C9C1B4' stroke-width='2'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='32' font-weight='600' fill='%23C45800'%3ERx%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" id="skip-link">Skip to main content</a>
+
+  <!-- Sticky Sitewide Header (NAV-01, NAV-02, NAV-03, USA-03, USA-04) -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#/" class="brand-link" aria-label="RxLogix Home" data-route="home">
+        <img src="assets/rxlogix-logo.png" alt="RxLogix" class="brand-logo" width="197" height="87">
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" data-mega="platform" aria-expanded="false" aria-controls="mega-platform">
+            <span data-i18n="nav.platform">Platform</span>
+            <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+          </button>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" data-mega="solutions" aria-expanded="false" aria-controls="mega-solutions">
+            <span data-i18n="nav.solutions">Solutions</span>
+            <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+          </button>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" data-mega="pvone" aria-expanded="false" aria-controls="mega-pvone">
+            <span data-i18n="nav.pvone">PVOne.AI</span>
+            <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+          </button>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" data-mega="interact" aria-expanded="false" aria-controls="mega-interact">
+            <span data-i18n="nav.interact">Interact</span>
+            <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+          </button>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" data-mega="company" aria-expanded="false" aria-controls="mega-company">
+            <span data-i18n="nav.company">Company</span>
+            <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+          </button>
+        </div>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="text-ctrl-btn" id="open-search-btn" aria-label="Open site search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <span class="hide-xs" data-i18n="searchBtn">Search</span>
+        </button>
+        <button type="button" class="text-ctrl-btn" id="lang-toggle-btn" aria-label="Switch language between English and Japanese">
+          <span data-i18n="langLabel">日本語</span>
+        </button>
+        <a href="#/request-a-demo" class="btn btn-primary" id="header-demo-btn" data-route="demo" data-i18n="demoBtn">Request a Demo</a>
+        <button type="button" class="text-ctrl-btn mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Single-level Mega Menus Container (NAV-02, NAV-03, USA-03) -->
+  <div id="mega-panels-root"></div>
+
+  <!-- Mobile Drawer (USA-04: 1-tap access to all 14 modules grouped by task, Demo stays outside) -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation"></div>
+
+  <!-- Breadcrumb Bar (NAV-04 - visible on all detail pages) -->
+  <div id="breadcrumb-bar" class="breadcrumb-bar" style="display:none;">
+    <div class="container">
+      <nav aria-label="Breadcrumb"><ol class="breadcrumbs" id="breadcrumb-list"></ol></nav>
+    </div>
+  </div>
+
+  <!-- Dynamic Main View -->
+  <main id="main-content" tabindex="-1"></main>
+
+  <!-- Sitewide Enterprise Footer (NAV-05) -->
+  <footer class="site-footer" role="contentinfo" id="site-footer"></footer>
+
+  <!-- Plain-Language Search Modal with Abbreviation & Spellcheck Support (USA-08, UTI-01) -->
+  <div class="modal-backdrop" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <strong id="search-modal-title" style="font-size:17px;">Search RxLogix</strong>
+        <button type="button" class="icon-btn" data-close-modal="search-modal" aria-label="Close search">✕</button>
+      </div>
+      <div class="modal-body">
+        <label for="site-search-input" class="sr-only" style="display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:8px;">
+          Search by task, product, abbreviation (PVR, PVCM, PVS), or domain:
+        </label>
+        <input type="search" id="site-search-input" class="field-input" placeholder='Try "aggregate reporting", "PVR", "PV Reprots", or "signal detection"...' autocomplete="off">
+        <div id="search-suggestion" style="margin-top:12px;"></div>
+        <div id="search-results" style="margin-top:16px; display:flex; flex-direction:column; gap:10px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- On-Demand Brand Film / Webinar Modal (HOM-02, RES-03: No autoplay, captions + transcript) -->
+  <div class="modal-backdrop" id="film-modal" role="dialog" aria-modal="true" aria-labelledby="film-modal-title">
+    <div class="modal-card" style="max-width:820px;">
+      <div class="modal-head">
+        <strong id="film-modal-title" style="font-size:17px;">RxLogix Platform Overview Film (90 sec)</strong>
+        <button type="button" class="icon-btn" data-close-modal="film-modal" aria-label="Close media player">✕</button>
+      </div>
+      <div class="modal-body" id="film-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Cookie & Privacy Preference Center (UTI-03, USA-11) -->
+  <div class="modal-backdrop" id="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-modal-title">
+    <div class="modal-card" style="max-width:560px;">
+      <div class="modal-head">
+        <strong id="cookie-modal-title" style="font-size:17px;">Privacy &amp; Cookie Preferences</strong>
+        <button type="button" class="icon-btn" data-close-modal="cookie-modal" aria-label="Close privacy preferences">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="font-size:14px;color:var(--ink-2);margin-top:0;">
+          Essential navigation, webinars, and demo requests always function without optional cookies. Manage optional analytics consent below or withdraw at any time.
+        </p>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid var(--rule);">
+          <div><strong>Essential Site Storage</strong><div style="font-size:12.5px;color:var(--muted);">Language preference and form reliability</div></div>
+          <span style="font-size:12.5px;font-weight:700;color:var(--green-aa);">Always Active</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);">
+          <div><strong>Optional Visitor Analytics</strong><div style="font-size:12.5px;color:var(--muted);">Product views and demo attribution (no field values logged)</div></div>
+          <label style="display:inline-flex;align-items:center;gap:8px;font-weight:600;cursor:pointer;">
+            <input type="checkbox" id="opt-analytics-toggle"> Allow
+          </label>
+        </div>
+        <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:20px;">
+          <button type="button" class="btn btn-secondary btn-sm" id="cookie-reject-btn">Reject Optional</button>
+          <button type="button" class="btn btn-primary btn-sm" id="cookie-accept-btn">Save &amp; Accept</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

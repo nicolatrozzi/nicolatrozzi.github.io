@@ -1,0 +1,109 @@
+/* latin */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/rxfont_00.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/rxfont_01.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/rxfont_02.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/rxfont_03.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/rxfont_04.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/rxfont_05.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(fonts/rxfont_06.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/rxfont_07.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/rxfont_08.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/rxfont_09.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Shippori Mincho (OFL) - Japanese Editorial Display Serif */
+@font-face {
+  font-family: 'Shippori Mincho';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/shippori_mincho_01.woff2) format('woff2');
+  unicode-range: U+a9, U+b7, U+d7, U+e9, U+201c-201d, U+25b6, U+2715, U+3001-3002, U+3005, U+3042, U+3044, U+3048, U+304a-304d, U+304f-3051, U+3054-3055, U+3057, U+3059, U+305b, U+305f-3061, U+3064-306b, U+306e-306f, U+3073, U+3076, U+3078-3079, U+307b, U+307e-3080, U+3082, U+3084, U+3086, U+3088-308c, U+308f, U+3092, U+30a1-30a4, U+30a6-30ad, U+30af-30b1, U+30b3, U+30b5, U+30b7-30bb, U+30bd, U+30bf, U+30c1, U+30c3-30c4, U+30c6-30cb, U+30cd, U+30d0-30d3, U+30d5-30d7, U+30d9, U+30db, U+30dd-30e3, U+30e5-30e7, U+30e9-30ed, U+30ef, U+30f3, U+30fb-30fc, U+4e00, U+4e0d-4e0e, U+4e16, U+4e2d, U+4e88, U+4e8b, U+4ea4, U+4eba, U+4ecb, U+4ed8, U+4ee3, U+4ee5, U+4ef6, U+4efb, U+4f01, U+4f1a, U+4f1d, U+4f34, U+4f4d, U+4f53, U+4f5c, U+4f7f, U+4f8b, U+4f9d, U+4fa1, U+4fb6, U+4fc2, U+4fdd, U+4fe1, U+4fee, U+5024, U+50cf, U+512a, U+5143, U+5148, U+5165, U+5168, U+516c, U+5171, U+5185, U+518d, U+51fa, U+5206-5207, U+5224-5225, U+5236, U+524d, U+5275, U+529b, U+52a0, U+52b9, U+52d5, U+52d9, U+52e4, U+5316, U+533b, U+5358, U+53b3, U+53ce, U+53d7, U+53ef, U+5408, U+540c-540d, U+5411, U+542b, U+544a, U+54c1, U+554f, U+5668, U+56fd, U+5728, U+5730, U+578b, U+57df, U+57fa, U+5831, U+5951, U+5968, U+59cb, U+5b50, U+5b58, U+5b66, U+5b89, U+5b8c, U+5b9a, U+5b9f, U+5ba2, U+5bb3, U+5bb9, U+5bfe, U+5c02, U+5c0e-5c0f, U+5c40, U+5c64-5c65, U+5e74, U+5e8a, U+5ea6, U+5ef6, U+5f15, U+5f53, U+5f71, U+5fc3, U+5fdc, U+6027, U+60a3, U+60c5, U+610f, U+6210, U+627f, U+6295, U+629e, U+62c5, U+62e0, U+62ec, U+6307, U+6311, U+63a8, U+63aa, U+63d0, U+63db, U+63f4, U+643a, U+652f, U+6570, U+6587, U+65ad, U+65b0, U+65e5, U+6620, U+662f, U+6642, U+66f8, U+66ff-6700, U+6709, U+671f, U+672c, U+6790, U+679c, U+67fb, U+6839, U+683c, U+6848, U+690d, U+691c, U+696d, U+6a19, U+6a2a, U+6a5f, U+6b27, U+6b62-6b63, U+6b74, U+6bd4, U+6c7a, U+6cbb, U+6cd5, U+6df7, U+6e08, U+6e2c, U+6e90, U+6e96, U+6f5c, U+70b9, U+7167, U+7269, U+7387, U+73fe, U+7406, U+751f, U+7523, U+7528, U+7533, U+753b, U+754c, U+755c, U+7565, U+75c7, U+7642, U+767a, U+7684, U+76e3-76e4, U+76ee, U+76f2, U+76f4, U+77e5, U+78ba, U+793a, U+793e, U+79c1, U+79d2, U+79f0, U+79fb, U+7b56, U+7ba1, U+7c73, U+7ca7, U+7d04, U+7d22, U+7d30, U+7d39, U+7d42, U+7d44, U+7d50, U+7d71, U+7d99, U+7e54, U+7f6e, U+7fa9, U+8005, U+80fd, U+8131, U+81e8, U+81ea, U+82e6, U+85ac, U+884c, U+8853, U+8868, U+88fd, U+8907, U+8981, U+898b, U+898f, U+8996, U+89a7, U+8a08, U+8a18, U+8a3a, U+8a3c, U+8a55, U+8a66, U+8a73, U+8a8d, U+8a9e, U+8aa4, U+8c61, U+8cab, U+8cb4, U+8cc7, U+8cea, U+8db3, U+8de1, U+8f03, U+8fbc, U+8fc5, U+8ffd, U+9001, U+901a, U+901f, U+9023, U+9038, U+9045, U+904b, U+904e, U+9069, U+9078, U+907a, U+91cd-91cf, U+9332, U+9580, U+958b, U+95a2, U+9632, U+9650, U+968f, U+96c6, U+96fb, U+975e, U+97ff, U+9806, U+9818, U+983c, U+9867, U+9a13, U+9ad8;
+}
+@font-face {
+  font-family: 'Shippori Mincho';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/shippori_mincho_02.woff2) format('woff2');
+  unicode-range: U+a9, U+b7, U+d7, U+e9, U+201c-201d, U+25b6, U+2715, U+3001-3002, U+3005, U+3042, U+3044, U+3048, U+304a-304d, U+304f-3051, U+3054-3055, U+3057, U+3059, U+305b, U+305f-3061, U+3064-306b, U+306e-306f, U+3073, U+3076, U+3078-3079, U+307b, U+307e-3080, U+3082, U+3084, U+3086, U+3088-308c, U+308f, U+3092, U+30a1-30a4, U+30a6-30ad, U+30af-30b1, U+30b3, U+30b5, U+30b7-30bb, U+30bd, U+30bf, U+30c1, U+30c3-30c4, U+30c6-30cb, U+30cd, U+30d0-30d3, U+30d5-30d7, U+30d9, U+30db, U+30dd-30e3, U+30e5-30e7, U+30e9-30ed, U+30ef, U+30f3, U+30fb-30fc, U+4e00, U+4e0d-4e0e, U+4e16, U+4e2d, U+4e88, U+4e8b, U+4ea4, U+4eba, U+4ecb, U+4ed8, U+4ee3, U+4ee5, U+4ef6, U+4efb, U+4f01, U+4f1a, U+4f1d, U+4f34, U+4f4d, U+4f53, U+4f5c, U+4f7f, U+4f8b, U+4f9d, U+4fa1, U+4fb6, U+4fc2, U+4fdd, U+4fe1, U+4fee, U+5024, U+50cf, U+512a, U+5143, U+5148, U+5165, U+5168, U+516c, U+5171, U+5185, U+518d, U+51fa, U+5206-5207, U+5224-5225, U+5236, U+524d, U+5275, U+529b, U+52a0, U+52b9, U+52d5, U+52d9, U+52e4, U+5316, U+533b, U+5358, U+53b3, U+53ce, U+53d7, U+53ef, U+5408, U+540c-540d, U+5411, U+542b, U+544a, U+54c1, U+554f, U+5668, U+56fd, U+5728, U+5730, U+578b, U+57df, U+57fa, U+5831, U+5951, U+5968, U+59cb, U+5b50, U+5b58, U+5b66, U+5b89, U+5b8c, U+5b9a, U+5b9f, U+5ba2, U+5bb3, U+5bb9, U+5bfe, U+5c02, U+5c0e-5c0f, U+5c40, U+5c64-5c65, U+5e74, U+5e8a, U+5ea6, U+5ef6, U+5f15, U+5f53, U+5f71, U+5fc3, U+5fdc, U+6027, U+60a3, U+60c5, U+610f, U+6210, U+627f, U+6295, U+629e, U+62c5, U+62e0, U+62ec, U+6307, U+6311, U+63a8, U+63aa, U+63d0, U+63db, U+63f4, U+643a, U+652f, U+6570, U+6587, U+65ad, U+65b0, U+65e5, U+6620, U+662f, U+6642, U+66f8, U+66ff-6700, U+6709, U+671f, U+672c, U+6790, U+679c, U+67fb, U+6839, U+683c, U+6848, U+690d, U+691c, U+696d, U+6a19, U+6a2a, U+6a5f, U+6b27, U+6b62-6b63, U+6b74, U+6bd4, U+6c7a, U+6cbb, U+6cd5, U+6df7, U+6e08, U+6e2c, U+6e90, U+6e96, U+6f5c, U+70b9, U+7167, U+7269, U+7387, U+73fe, U+7406, U+751f, U+7523, U+7528, U+7533, U+753b, U+754c, U+755c, U+7565, U+75c7, U+7642, U+767a, U+7684, U+76e3-76e4, U+76ee, U+76f2, U+76f4, U+77e5, U+78ba, U+793a, U+793e, U+79c1, U+79d2, U+79f0, U+79fb, U+7b56, U+7ba1, U+7c73, U+7ca7, U+7d04, U+7d22, U+7d30, U+7d39, U+7d42, U+7d44, U+7d50, U+7d71, U+7d99, U+7e54, U+7f6e, U+7fa9, U+8005, U+80fd, U+8131, U+81e8, U+81ea, U+82e6, U+85ac, U+884c, U+8853, U+8868, U+88fd, U+8907, U+8981, U+898b, U+898f, U+8996, U+89a7, U+8a08, U+8a18, U+8a3a, U+8a3c, U+8a55, U+8a66, U+8a73, U+8a8d, U+8a9e, U+8aa4, U+8c61, U+8cab, U+8cb4, U+8cc7, U+8cea, U+8db3, U+8de1, U+8f03, U+8fbc, U+8fc5, U+8ffd, U+9001, U+901a, U+901f, U+9023, U+9038, U+9045, U+904b, U+904e, U+9069, U+9078, U+907a, U+91cd-91cf, U+9332, U+9580, U+958b, U+95a2, U+9632, U+9650, U+968f, U+96c6, U+96fb, U+975e, U+97ff, U+9806, U+9818, U+983c, U+9867, U+9a13, U+9ad8;
+}
+
